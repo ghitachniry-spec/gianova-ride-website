@@ -24,13 +24,14 @@
         <h1 data-i18n="heroTitle">Louez votre scooter électrique à Casablanca.</h1>
         <p class="lead" data-i18n="heroLead">Déplacez-vous librement, économiquement et simplement avec GIANOVA RIDE.</p>
         <div class="price-pill"><span data-i18n="from">À partir de</span> <strong>150 DH</strong><span data-i18n="perDay">/ jour</span></div>
-        <div class="hero-actions"><a class="btn" href="#booking" data-i18n="bookNow">Réserver maintenant</a><a class="btn btn-outline" href="#scooters" data-i18n="discover">Découvrir les scooters</a></div>
+        <div class="hero-actions"><a class="btn" href="#booking" data-i18n="bookNow">Réserver maintenant</a><a class="btn btn-outline" href="#scooters" data-i18n="discover">Découvrir les scooters</a><a class="btn btn-outline" href="https://maps.app.goo.gl/iLFrkbizZiUGZRPg7" target="_blank" rel="noopener" data-i18n="location">Notre localisation</a></div>
         <div class="quick-stats"><div><strong>90–105 km</strong><span data-i18n="range">Autonomie</span></div><div><strong>3 h</strong><span data-i18n="charge">Recharge</span></div><div><strong>53 km/h</strong><span data-i18n="speed">Vitesse max.</span></div></div>
       </div>
       <div class="hero-visual">
-        <div class="photo-frame">
-          <img src="assets/scooter-red.jpg" alt="Scooter électrique MOBELEC S6 GIANOVA RIDE" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-          <div class="photo-placeholder"><span>GIANOVA RIDE</span><b>Votre MOBELEC S6 ici</b><small>Ajoutez votre photo : assets/scooter-red.jpg</small></div>
+        <div class="photo-frame hero-video-frame">
+          <video class="hero-video" autoplay muted loop playsinline poster="assets/scooter-red.webp" aria-label="Vidéo GIANOVA RIDE et scooters MOBELEC S6">
+            <source src="assets/gianova-ride-hero.mp4" type="video/mp4">
+          </video>
         </div>
         <span class="visual-tag">100% ELECTRIC</span>
       </div>
@@ -45,7 +46,7 @@
     <section class="section" id="scooters">
       <div class="section-heading"><p class="eyebrow" data-i18n="ourModel">NOTRE MODÈLE</p><h2 data-i18n="scooterTitle">Découvrez le MOBELEC S6</h2><p data-i18n="scooterLead">Un scooter électrique pensé pour vos déplacements à Casablanca.</p></div>
       <div class="scooter-card">
-        <div class="scooter-photo"><img src="assets/scooter-blue.jpg" alt="MOBELEC S6 scooter électrique" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>MOBELEC S6</span><b>Photo du scooter</b><small>Ajoutez votre photo : assets/scooter-blue.jpg</small></div></div>
+        <div class="scooter-photo"><img src="assets/scooter-blue.webp" alt="MOBELEC S6 scooter électrique" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>MOBELEC S6</span><b>Photo du scooter</b><small>Ajoutez votre photo : assets/scooter-blue.webp</small></div></div>
         <div class="specs"><h3>MOBELEC S6</h3><p data-i18n="specIntro">Confort et liberté pour vos trajets.</p><ul><li><b>90–105 km</b> <span data-i18n="range">Autonomie</span></li><li><b>3 heures</b> <span data-i18n="charge">Recharge</span></li><li><b>53 km/h</b> <span data-i18n="speed">Vitesse max.</span></li><li data-i18n="removable">Batterie amovible et rechargeable à l'extérieur</li><li data-i18n="noDeposit">Location sans caution</li></ul><a class="btn" href="#booking" data-i18n="bookModel">Réserver ce modèle</a></div>
       </div>
     </section>
@@ -63,7 +64,7 @@
     </section>
 
     <section class="section booking-section" id="booking">
-      <div class="booking-copy"><p class="eyebrow" data-i18n="quickBooking">RÉSERVATION RAPIDE</p><h2 data-i18n="bookingTitle">Prêt à prendre la route ?</h2><p data-i18n="bookingLead">Remplissez vos informations. Votre demande sera préparée sur WhatsApp.</p><div class="contact-note"><b>WhatsApp</b><span>+212 721 788599</span></div></div>
+      <div class="booking-copy"><p class="eyebrow" data-i18n="quickBooking">RÉSERVATION RAPIDE</p><h2 data-i18n="bookingTitle">Prêt à prendre la route ?</h2><p data-i18n="bookingLead">Remplissez vos informations. Votre demande sera préparée sur WhatsApp.</p><div class="contact-note"><b>WhatsApp</b><span>+212 721 788599</span><a class="map-link" href="https://maps.app.goo.gl/iLFrkbizZiUGZRPg7" target="_blank" rel="noopener" data-i18n="location">Notre localisation</a></div></div>
       <form id="bookingForm" class="booking-form">
         <label><span data-i18n="name">Nom complet</span><input name="name" required autocomplete="name" placeholder="Votre nom"></label>
         <label><span data-i18n="phone">Téléphone</span><input name="phone" required type="tel" autocomplete="tel" placeholder="+212 ..."></label>
@@ -75,7 +76,7 @@
       </form>
     </section>
 
-    <section class="section gallery" id="gallery"><div class="section-heading"><p class="eyebrow" data-i18n="galleryEyebrow">EN IMAGES</p><h2 data-i18n="galleryTitle">GIANOVA RIDE en mouvement</h2><p data-i18n="galleryLead">Ajoutez vos photos réelles dans le dossier assets.</p></div><div class="gallery-grid"><div class="gallery-tile"><img src="assets/scooter-green.jpg" alt="MOBELEC S6 vert" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><b>Photo verte</b><small>assets/scooter-green.jpg</small></div></div><div class="gallery-tile"><img src="assets/scooter-red.jpg" alt="MOBELEC S6 rouge" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><b>Photo rouge</b><small>assets/scooter-red.jpg</small></div></div><div class="gallery-tile"><img src="assets/scooter-blue.jpg" alt="MOBELEC S6 bleu" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><b>Photo bleue</b><small>assets/scooter-blue.jpg</small></div></div></div></section>
+    <section class="section gallery" id="gallery"><div class="section-heading"><p class="eyebrow" data-i18n="galleryEyebrow">EN IMAGES</p><h2 data-i18n="galleryTitle">GIANOVA RIDE en mouvement</h2><p data-i18n="galleryLead">Ajoutez vos photos réelles dans le dossier assets.</p></div><div class="gallery-grid"><div class="gallery-tile"><img src="assets/scooter-green.webp" alt="MOBELEC S6 vert" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><b>Photo verte</b><small>assets/scooter-green.webp</small></div></div><div class="gallery-tile"><img src="assets/scooter-red.webp" alt="MOBELEC S6 rouge" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><b>Photo rouge</b><small>assets/scooter-red.webp</small></div></div><div class="gallery-tile"><img src="assets/scooter-blue.webp" alt="MOBELEC S6 bleu" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><b>Photo bleue</b><small>assets/scooter-blue.webp</small></div></div></div></section>
   </main>
 
   <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">G</span><span>GIANOVA <b>RIDE</b><small>RIDE SMARTER TOMORROW</small></span></a><p data-i18n="footerLine">Location de scooters électriques à Casablanca.</p><a href="https://wa.me/212721788599" target="_blank" rel="noopener">+212 721 788599 · WhatsApp</a><small>© <span id="year"></span> GIANOVA RIDE. <span data-i18n="rights">Tous droits réservés.</span></small></footer>
