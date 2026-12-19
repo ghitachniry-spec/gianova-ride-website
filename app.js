@@ -388,3 +388,24 @@ if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
   navigator.serviceWorker.register("./service-worker.js").catch(() => {});
 }
 }
+// Ajouter un bouton de réservation sous chaque scooter
+document.querySelectorAll(".gallery-tile").forEach((tile) => {
+  const image = tile.querySelector("img");
+  const color = image.alt.replace("MOBELEC S6", "").trim();
+
+  const button = document.createElement("a");
+  button.href = "#booking";
+  button.className = "btn gallery-book-btn";
+  button.textContent = "Réserver ce scooter";
+  button.style.display = "block";
+  button.style.marginTop = "15px";
+  button.style.textAlign = "center";
+  button.style.width = "100%";
+
+  button.addEventListener("click", () => {
+    const notes = document.querySelector('[name="notes"]');
+    notes.value = "Je souhaite réserver le scooter MOBELEC S6 couleur : " + color;
+  });
+
+  tile.appendChild(button);
+});
