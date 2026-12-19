@@ -377,7 +377,7 @@ if (oldForm) {
       "_blank"
     );
   });
-}
+
 
 // Année automatique
 const year = document.getElementById("year");
